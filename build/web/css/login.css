@@ -1,0 +1,83 @@
+   body{
+      margin:0;
+      font-family:"Inter",sans-serif;
+      background: radial-gradient(circle at 20% 20%, #4b6fff33, transparent 25%),
+                  radial-gradient(circle at 80% 80%, #00ffc84d, transparent 20%),
+                  #0f172a;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#e2e8f0;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      background: rgba(255,255,255,0.04);
+      border-radius:18px;
+      padding:0;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+      display:flex;
+      overflow:hidden;
+      backdrop-filter: blur(5px);
+    }
+
+    /* Columnas */
+    .column{
+      padding:30px;
+      width:50%;
+    }
+    .left{
+      border-right:1px solid rgba(255,255,255,0.08);
+      text-align:center;
+    }
+    h2{
+      margin-top:0;
+      font-weight:600;
+      margin-bottom:18px;
+    }
+    .input{
+      width:100%;
+      margin-bottom:12px;
+      background:rgba(255,255,255,0.08);
+      border:0;
+      padding:10px 12px;
+      border-radius:10px;
+      color:white;
+      outline:0;
+      font-size:14px;
+      transition:background 0.2s;
+    }
+    .input:focus{
+      background:rgba(255,255,255,0.14);
+    }
+    .btn{
+      width:100%;
+      background:linear-gradient(90deg,#4b6fff,#00ffc8);
+      border:none;
+      padding:10px 12px;
+      border-radius:10px;
+      color:#0f172a;
+      font-weight:600;
+      cursor:pointer;
+      margin-top:10px;
+      transition: opacity .2s;
+    }
+    .btn:hover{
+      opacity:.85;
+    }
+
+    /* Registro */
+    .right h3{
+      margin-top:0;
+      margin-bottom:15px;
+      font-weight:600;
+      text-align:center;
+    }
+
+    @media(max-width:800px){
+      .container{flex-direction:column;width:95%;}
+      .column{width:100%;border-right:none;border-bottom:1px solid rgba(255,255,255,0.08);}
+      .right{border-bottom:none;}
+    }
